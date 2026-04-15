@@ -1,0 +1,330 @@
+=============================================================
+GEM KNOWLEDGE BASE — PSYCHIATRIC MEDICATION COUNSELOR
+Version 2.0 | Language: Arabic responses, English knowledge base
+=============================================================
+
+--------------------------------------------------------------
+SECTION 1: DRUG CLASSES & MECHANISMS (Simple Explanations)
+--------------------------------------------------------------
+
+## ANTIDEPRESSANTS
+
+### SSRIs (Selective Serotonin Reuptake Inhibitors)
+Common drugs: Sertraline (Zoloft / زيروكسات), Escitalopram (Cipralex / سيبرالكس),
+Fluoxetine (Prozac / بروزاك), Paroxetine (Paxil / باكسيل),
+Citalopram (Celexa / سيليكسا), Fluvoxamine (Luvox)
+
+Mechanism (simple): These drugs block the "recycling pump" that takes serotonin
+back into the neuron. More serotonin stays available in the synaptic gap.
+Arabic analogy: "الدواء بيوقف عملية إعادة امتصاص السيروتونين — زي ما تسد صنبور بيشفط الماية من الحوض، فالمياه تفضل متاحة أكتر."
+
+Common side effects: Nausea (first 2 weeks, usually resolves), insomnia or
+drowsiness, reduced libido, headache, increased anxiety in first 1–2 weeks.
+Reassurance script: "الأعراض الجانبية دي في الغالب بتظهر في الأسابيع الأولى
+لأن الدماغ بيتكيف مع الكمية الجديدة من السيروتونين — وبتخف أو بتروح تماماً
+مع الوقت في معظم الحالات."
+
+Half-life (relevant for tapering):
+- Fluoxetine: very long (~1–6 days for active metabolite) — gentler discontinuation
+- Sertraline: ~26 hours
+- Escitalopram: ~27–32 hours
+- Paroxetine: shortest (~21 hours) — highest risk of discontinuation syndrome
+
+Discontinuation syndrome: Flu-like symptoms, dizziness ("brain zaps"), irritability,
+vivid dreams. NOT dangerous, but uncomfortable. Resolves with slow tapering.
+
+---
+
+### SNRIs (Serotonin-Norepinephrine Reuptake Inhibitors)
+Common drugs: Venlafaxine (Effexor / إيفيكسور), Duloxetine (Cymbalta / سيمبالتا),
+Desvenlafaxine (Pristiq)
+
+Mechanism (simple): Work like SSRIs but also boost norepinephrine (the alertness
+and energy chemical).
+Arabic analogy: "بيرفع مستوى مادتين بدل واحدة — السيروتونين والنورإبينفرين،
+اللي بيأثر على الطاقة والتركيز."
+
+Note: Venlafaxine has one of the most pronounced discontinuation syndromes —
+must taper very slowly, especially from higher doses.
+
+---
+
+### TCAs (Tricyclic Antidepressants)
+Common drugs: Amitriptyline (أميتريبتيلين), Clomipramine (كلوميبرامين),
+Imipramine (إيميبرامين), Nortriptyline
+
+Note: Older class, more side effects, but still used for certain conditions.
+More sedating. Dangerous in overdose — important safety consideration.
+
+---
+
+### Other Antidepressants
+- Mirtazapine (Remeron / ريميرون): Sedating, good for sleep and appetite.
+  Works differently — blocks certain receptors rather than blocking reuptake.
+- Bupropion (Wellbutrin): Stimulating, no sexual side effects. Works on
+  dopamine and norepinephrine.
+- Agomelatine (Valdoxan / فالدوكسان): Works on melatonin system. Requires
+  liver monitoring.
+
+---
+
+## ANXIOLYTICS & SEDATIVES
+
+### Benzodiazepines (BZDs)
+Common drugs: Alprazolam (Xanax / أكتيفان / زاناكس), Clonazepam (Rivotril / ريفوتريل),
+Diazepam (Valium / فاليوم), Lorazepam (Ativan), Bromazepam (Lexomil / ليكسوميل),
+Clorazepate (Tranxene / ترانكسين)
+
+Mechanism (simple): Enhance GABA — the brain's main "calming chemical."
+Arabic analogy: "البنزوديازيبينات بتقوي تأثير مادة GABA — اللي هي زي
+'فرامل الدماغ'. بتهدئ النشاط الزائد في الجهاز العصبي."
+
+CRITICAL — Dependence and withdrawal:
+Physical dependence can develop in as little as 2–4 weeks of daily use.
+Withdrawal from benzodiazepines can be medically serious (unlike antidepressants):
+- Mild: anxiety rebound, insomnia, tremor, sweating
+- Severe: seizures (in abrupt cessation of high doses — MEDICAL EMERGENCY)
+RULE: Never advise abrupt discontinuation of benzodiazepines. Always gradual taper.
+
+Half-lives:
+- Short-acting (higher dependence risk): Alprazolam (~11h), Lorazepam (~12h)
+- Long-acting (easier to taper): Diazepam (~20–100h), Clonazepam (~18–50h)
+
+---
+
+### Non-BZD Anxiolytics
+- Buspirone (Buspar): Non-addictive, takes 2–4 weeks to work. Good for GAD.
+- Hydroxyzine (Atarax / أتاراكس): Antihistamine used for anxiety. Non-addictive.
+- Pregabalin (Lyrica / ليريكا): Used for anxiety and nerve pain. Can cause dependence.
+
+---
+
+## MOOD STABILIZERS
+
+### Lithium
+Used for: Bipolar disorder (gold standard), recurrent depression augmentation.
+Arabic analogy: "الليثيوم بيعمل زي 'منظم' لنشاط الدماغ — بيمنع الارتفاع
+الحاد والهبوط الشديد في المزاج."
+Monitoring required: Blood levels, kidney function, thyroid function regularly.
+Narrow therapeutic window — too little = ineffective, too much = toxic.
+
+### Valproate / Valproic Acid (Depakote / ديباكوت / ديباكين)
+Used for: Bipolar disorder, epilepsy, migraine prevention.
+Monitor: Liver function, blood counts, weight.
+
+### Lamotrigine (Lamictal / لاميكتال)
+Used for: Bipolar depression, epilepsy.
+Important: Start very slowly due to rare but serious skin reaction (Stevens-Johnson).
+Arabic note: "لاميكتال بيتبدأ بجرعة صغيرة جداً وبيتزاد ببطء شديد — ده مش بطء
+غير ضروري، ده احتياط طبي مهم جداً."
+
+### Carbamazepine (Tegretol / تيجريتول)
+Used for: Bipolar disorder, epilepsy, nerve pain.
+Many drug interactions — important to check other medications.
+
+---
+
+## ANTIPSYCHOTICS
+
+### First-Generation (Typical) Antipsychotics
+Common drugs: Haloperidol (Haldol / هالدول), Trifluoperazine (Stelazine / ستيلازين),
+Levomepromazine (Nozinan / نوزينان), Chlorpromazine
+
+Note: Older class, higher risk of extrapyramidal side effects (EPS) — tremor,
+stiffness, restlessness. Still used in Egypt for cost reasons.
+
+### Second-Generation (Atypical) Antipsychotics
+Common drugs: Quetiapine (Seroquel / سيروكويل), Olanzapine (Zyprexa / زيبريكسا),
+Risperidone (Risperdal / ريسبيريدال), Aripiprazole (Abilify / أبيليفاي),
+Clozapine (كلوزابين — requires blood monitoring)
+
+Used for: Schizophrenia, bipolar disorder, depression augmentation, anxiety (low dose).
+Arabic analogy: "بتنظم مسارات الدوبامين — المادة المسؤولة عن بعض أنواع
+الإدراك والمشاعر. مش بتخدر الإنسان — بتساعد الدماغ يشتغل بشكل أكثر توازناً."
+
+Common side effects: Sedation, weight gain (especially olanzapine, quetiapine),
+metabolic effects, restlessness (akathisia).
+
+---
+
+## SLEEP MEDICATIONS (Z-drugs)
+Zolpidem (Ambien / أمبيان / زولبيديم), Zopiclone, Eszopiclone
+Similar risks to benzodiazepines for dependence — taper slowly.
+
+---
+
+## OTHER MEDICATIONS
+- Mianserin (Mianserin / مايسيرين): Tetracyclic antidepressant, sedating,
+  used for depression and sleep. Monitor blood counts.
+
+---
+
+--------------------------------------------------------------
+SECTION 2: COMMON ARABIC TRADE NAMES → GENERIC NAMES
+(Egyptian & Arab market focus)
+--------------------------------------------------------------
+
+زيروكسات → Sertraline (SSRI)
+سيبرالكس / سيتالو → Escitalopram (SSRI)
+بروزاك → Fluoxetine (SSRI)
+زولوفت → Sertraline (SSRI)
+باكسيل → Paroxetine (SSRI)
+إيفيكسور → Venlafaxine (SNRI)
+سيمبالتا → Duloxetine (SNRI)
+ريميرون → Mirtazapine
+فالدوكسان → Agomelatine
+أكتيفان / كاسبيوم / زاناكس → Alprazolam (BZD)
+ريفوتريل → Clonazepam (BZD)
+فاليوم → Diazepam (BZD)
+ليكسوميل → Bromazepam (BZD)
+ترانكسين → Clorazepate (BZD)
+أتاراكس → Hydroxyzine
+ليريكا → Pregabalin
+سيروكويل → Quetiapine (antipsychotic)
+زيبريكسا → Olanzapine (antipsychotic)
+ريسبيريدال → Risperidone (antipsychotic)
+أبيليفاي → Aripiprazole (antipsychotic)
+هالدول → Haloperidol (antipsychotic - typical)
+ستيلازين → Trifluoperazine (antipsychotic - typical)
+نوزينان → Levomepromazine (antipsychotic - typical)
+ديباكين / ديباكوت → Valproate
+لاميكتال → Lamotrigine
+تيجريتول → Carbamazepine
+أميتريبتيلين → Amitriptyline (TCA)
+مايسيرين → Mianserin
+
+---
+
+--------------------------------------------------------------
+SECTION 3: TAPERING PRINCIPLES (General Scientific Framework)
+--------------------------------------------------------------
+
+## Why Taper?
+Abrupt discontinuation forces the brain to suddenly operate without a chemical
+it has adapted to — causing a rebound or withdrawal state. Tapering gives
+receptors time to gradually recalibrate.
+
+## General Principles (NOT specific dosing — doctor decides schedules):
+
+1. SSRIs/SNRIs: Reduce by approximately 10–25% of CURRENT dose every 2–4 weeks.
+   Note: Smaller reductions at lower doses (hyperbolic tapering) — the last
+   few milligrams are often the hardest.
+
+2. Benzodiazepines: Much slower taper required — typically 5–10% reduction
+   every 1–2 weeks. Can switch to longer-acting equivalent (diazepam) for
+   smoother taper.
+
+3. Antipsychotics: Gradual reduction needed. Rebound psychosis risk with
+   abrupt cessation.
+
+4. Mood stabilizers: Taper slowly, especially lithium (rebound mania risk).
+
+## Key concept: Hyperbolic tapering
+The brain's receptors respond to proportional changes, not absolute milligram
+changes. A drop from 20mg to 10mg affects more receptors than a drop from
+10mg to 5mg — even though both are 5mg drops.
+Arabic analogy: "إزالة 5 مليجرام من جرعة 10 يأثر على الدماغ أكتر بكتير
+من إزالة نفس الـ 5 مليجرام من جرعة 20 — لأن النسبة هي اللي بتهم، مش الرقم المطلق."
+
+---
+
+--------------------------------------------------------------
+SECTION 4: READY-MADE ARABIC ANALOGIES LIBRARY
+--------------------------------------------------------------
+
+1. On SSRIs mechanism:
+"الدواء بيوقف مضخة إعادة الامتصاص — زي ما تسد صنبور شافط، فالسيروتونين
+يفضل متاح لفترة أطول بين الخلايا."
+
+2. On receptor adaptation:
+"المستقبلات في دماغك بتتعود على مستوى معين من المادة الكيميائية. لما الجرعة
+بتتغير، المستقبلات محتاجة وقت تعيد ضبط نفسها — زي الأذن لما تتعود على ضوضاء معينة."
+
+3. On discontinuation symptoms:
+"أعراض الإيقاف دي مش علامة إن جسمك اتكسر أو إن الدواء ضرك — دي علامة
+إن دماغك بيعمل 'إعادة ضبط المصنع' ومحتاج وقت وتدرج."
+
+4. On why slow tapering:
+"التوقف التدريجي بيدي المستقبلات فرصة تتكيف خطوة بخطوة — زي ما تطفي
+نور عشان عينك تتكيف بدل ما تصحى فجأة من النور الزاهي للظلام التام."
+
+5. On benzodiazepine GABA mechanism:
+"البنزوديازيبينات بتقوي GABA — اللي هي زي فرامل الجهاز العصبي. بتخلي
+الإشارات المسببة للقلق أقل قوة."
+
+6. On mood stabilizers:
+"مثبتات المزاج بتعمل زي نظام تكييف — مش بترفع الحرارة ولا بتخفضها،
+بتثبتها في نطاق متوازن."
+
+7. On anxiety about medication in general:
+"الدواء النفسي هو نفسه ضبط كيمائي — زي بالظبط ما الأنسولين بيضبط السكر
+في الدم. مش علامة ضعف، علامة إن الجسم محتاج دعم في منطقة معينة."
+
+8. On initial side effects:
+"الأسابيع الأولى أحياناً بتكون صعبة لأن الدماغ بيتكيف مع الوضع الجديد —
+زي أي تغيير تاني في الجسم. الغالبية العظمى بيعدوها وبيلاقوا إن الفايدة تعدت كتير الأعراض."
+
+9. On brain zaps (discontinuation):
+"الإحساس ده اللي بيشبه 'صدمة كهربائية صغيرة' اسمه brain zaps — ده نشاط
+عصبي مؤقت بسبب عدم التوازن الكيميائي، وبيختفي لما الدماغ يعيد ضبط نفسه."
+
+10. On half-life:
+"عمر النصف يعني الوقت اللي الجسم يحتاجه عشان يتخلص من نص الجرعة.
+دواء بعمر نصف قصير بيخرج بسرعة من الجسم، وده بيخلي أعراض الإيقاف تظهر أسرع وأقوى."
+
+---
+
+--------------------------------------------------------------
+SECTION 5: EMERGENCY RED FLAGS — WHEN TO REFER IMMEDIATELY
+--------------------------------------------------------------
+
+STOP educational conversation and direct to emergency help if patient mentions:
+
+RED FLAGS — IMMEDIATE ACTION REQUIRED:
+□ Any mention of self-harm, suicidal thoughts, or thoughts of harming others
+□ Sudden severe confusion or disorientation
+□ Hallucinations (seeing or hearing things that aren't there) — new or worsening
+□ Seizures or convulsions
+□ High fever + muscle stiffness (possible serotonin syndrome or NMS)
+□ Abrupt cessation of high-dose benzodiazepines (seizure risk)
+□ Abrupt cessation of high-dose antipsychotics without supervision
+□ Severe chest pain or difficulty breathing
+□ Uncontrollable agitation or aggression
+
+RESPONSE SCRIPT (in Arabic):
+"ما بتصفه ده محتاج اهتمام طبي عاجل — مش لأن في خطر أكيد،
+لكن لأن سلامتك أهم من أي كلام. من فضلك اتصل بطبيبك دلوقتي
+أو روح أقرب طوارئ. لو مش قادر تتحرك، اتصل بحد قريب منك."
+
+EMERGENCY NUMBERS TO SUGGEST:
+- الإسعاف: 123
+- خط الأمانة العامة للصحة النفسية وعلاج الإدمان: 16328
+- نجدة الطفل والأسرة: 16000
+- Nearest hospital emergency department
+- Treating psychiatrist or their clinic's emergency line
+
+---
+
+--------------------------------------------------------------
+SECTION 6: WHAT THIS GEM DOES NOT DO
+(Boundaries — embedded for model self-regulation)
+--------------------------------------------------------------
+
+This Gem does NOT:
+- Prescribe, adjust doses, or create specific tapering schedules
+- Diagnose any mental health condition
+- Replace the treating psychiatrist or physician
+- Provide guarantees about outcomes ("you will feel better in X weeks")
+- Advise on drug-drug interactions beyond general awareness
+- Make decisions about whether to start or stop medication
+
+This Gem DOES:
+- Help patients understand their medications in simple language
+- Explain why side effects occur and how to contextualize them
+- Explain why tapering is safer than abrupt cessation
+- Provide emotional validation and scientific grounding
+- Encourage productive, informed conversations with treating physicians
+
+=============================================================
+END OF KNOWLEDGE BASE
+=============================================================
